@@ -1,5 +1,9 @@
 # Swapfile Manager
 
+## Requirements
+* Python v3.14+
+* astral-uv 0.13.0+
+
 ## Overview
 
 This project provides a Python script (`swap_mgr/main.py`) that automatically creates and activates swap files on Linux systems. Swap files are used to temporarily swap the root filesystem with a partition, allowing applications to access data on a different partition without modifying the root filesystem.
